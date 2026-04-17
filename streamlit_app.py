@@ -5,7 +5,7 @@ st.title("🛰️ EuroSAT Satellite Classifier")
 st.write("Ladda upp en satellitbild (64x64) för att se markanvändning.")
 
 # ÄNDRA DENNA till din AWS EC2 Publika IP eller domän
-API_URL = "http://DIN-AWS-IP:8000/predict"
+API_URL = "http://13.62.6.30:8000/predict"
 
 uploaded_file = st.file_uploader("Välj en bild...", type=["jpg", "png", "jpeg"])
 
